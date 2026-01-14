@@ -11,8 +11,15 @@
 // Vergadering om 17:00
 // ==========================================
 
+console.log(`====================
+     OPDRACHT 1
+====================`)
+
 const meetingTimes = ['09:00', '10:30', '14:00', '15:30', '17:00'];
 
+for (let i = 0; i < meetingTimes.length; i++) {
+    console.log(`Vergadering om ${meetingTimes[i]}`);
+}
 
 // ==========================================
 // Opdracht 2. In tegenstelling tot Bob, werken de andere medewerkers van Loop-it Solutions wél hard.
@@ -25,8 +32,20 @@ const meetingTimes = ['09:00', '10:30', '14:00', '15:30', '17:00'];
 // console.log(salaries) geeft [3360, 2467.5, 2940, 3675, 2940]
 // ==========================================
 
+console.log(`====================
+     OPDRACHT 2
+====================`)
+
 const salaries = [3200, 2350, 2800, 3500, 2800];
 
+function applyUniformSalaryIncrease (salaries, multiplier) {
+    for (let i = 0; i < salaries.length; i++) {
+        salaries[i] = salaries[i] * multiplier;
+    }
+}
+
+applyUniformSalaryIncrease(salaries, 1.05);
+console.log(salaries);
 
 // ==========================================
 // Opdracht 3. Eén van Bob's taken is medewerkers feliciteren met hun "zoveelste" verjaardag.
@@ -37,8 +56,24 @@ const salaries = [3200, 2350, 2800, 3500, 2800];
 // console.log(birthYears) geeft [30, 28, 35, 22, 43]
 // ==========================================
 
+console.log(`====================
+     OPDRACHT 3
+====================`)
+
 const birthYears = [1995, 1997, 1990, 2003, 1982];
 
+function birthYearsToAge (birthYearsArray, currentYear) {
+    for (let i = 0; i < birthYearsArray.length; i++) {
+        birthYearsArray[i] = yearToAge(birthYearsArray[i], currentYear);
+    }
+}
+
+function yearToAge(year, currentYear) {
+    return currentYear - year;
+}
+
+birthYearsToAge(birthYears, 2025);
+console.log(birthYears);
 
 // ==========================================
 // Opdracht 4. Bob houdt bij hoeveel verlofuren medewerkers per maand opnemen. Nu wil hij voor het nieuwe jaar een bonusstructuur toepassen:
@@ -50,7 +85,28 @@ const birthYears = [1995, 1997, 1990, 2003, 1982];
 // console.log(leaveHours) geeft [12, 4.5, 4, 3.5, 1.5]
 // ==========================================
 
+console.log(`====================
+     OPDRACHT 4
+====================`)
+
 const leaveHours = [6, 9, 2, 7, 3];
+
+function applyLeaveHoursIncentive(leaveHours, evenMultiplier, unevenMultiplier) {
+    for (let i = 0; i < leaveHours.length; i++) {
+        if (leaveHours[i] === 0) {
+            break
+        } else if (leaveHours[i] % 2 === 0) {
+            leaveHours[i] *= evenMultiplier;
+        } else if (leaveHours[i] % 2 === 1) {
+            leaveHours[i] *= unevenMultiplier;
+        } else {
+            break
+        }
+    }
+}
+
+applyLeaveHoursIncentive(leaveHours, 2, 0.5);
+console.log(leaveHours);
 
 
 // ==========================================
@@ -67,6 +123,19 @@ const leaveHours = [6, 9, 2, 7, 3];
 
 // ==========================================
 
+console.log(`====================
+     OPDRACHT 5
+====================`)
+
+
 const productionCodes = [" abC123  ", "  DEF456", "ghi789  ", "JKL012"];
 
+function normaliseStringArray (array) {
+    for (let i = 0; i < array.length; i++) {
+        array[i] = array[i].trim().toUpperCase();
+    }
+}
+
+normaliseStringArray(productionCodes);
+console.log(productionCodes);
 

@@ -15,6 +15,10 @@
 // 	'Beste Otis, je salaris van €2800,- is zojuist overgemaakt. Val me nu alsjeblieft niet meer lastig.',
 // ==========================================
 
+console.log(`====================
+     OPDRACHT 1
+====================`)
+
 const salaryDetails = [
 	{name: 'Max', salary: 3200},
 	{name: 'Sophia', salary: 2350},
@@ -22,6 +26,10 @@ const salaryDetails = [
 	{name: 'Nina', salary: 3500},
 	{name: 'Otis', salary: 2800}
 ];
+
+for (let i = 0; i < salaryDetails.length; i++) {
+    console.log(`Beste ${salaryDetails[i].name}, je salaris van €${salaryDetails[i].salary},- is zojuist overgemaakt. Val me nu alsjeblieft niet meer lastig.`);
+}
 
 // ==========================================
 // Opdracht 2. Wanneer iemand een verlof-aanvraag doet, moet Bob eerst uit zijn hoofd uitrekenen of deze medewerker nog
@@ -36,6 +44,10 @@ const salaryDetails = [
 // 	'Otis heeft nog 18 vakantiedagen over.',
 // ==========================================
 
+console.log(`====================
+     OPDRACHT 2
+====================`)
+
 const vacationDays = [
 	{name: 'Max', totalVacationDays: 25, usedVacationDays: 10},
 	{name: 'Sophia', totalVacationDays: 30, usedVacationDays: 15},
@@ -44,6 +56,9 @@ const vacationDays = [
 	{name: 'Otis', totalVacationDays: 25, usedVacationDays: 7},
 ];
 
+for (let i = 0; i < vacationDays.length; i++) {
+    console.log(`${vacationDays[i].name} heeft nog ${vacationDays[i].totalVacationDays - vacationDays[i].usedVacationDays} vakantiedagen over.`)
+}
 
 // ==========================================
 // Opdracht 3. Bob heeft een lijst van medewerkers en de opleidingen die ze volgen. Hij wil weten wie er een opleiding volgen
@@ -55,6 +70,10 @@ const vacationDays = [
 // Ali: Communicatietraining
 // ==========================================
 
+console.log(`====================
+     OPDRACHT 3
+====================`)
+
 const employeesInTraining = [
 	{name: 'Max', training: 'Leiderschapstraining', month: 'Januari'},
 	{name: 'Sophia', training: 'Projectmanagement', month: 'Februari'},
@@ -62,6 +81,12 @@ const employeesInTraining = [
 	{name: 'Nina', training: 'Teamworktraining', month: 'Maart'},
 	{name: 'Otis', training: 'Teamworktraining', month: 'Februari'},
 ];
+
+for (let i = 0; i < employeesInTraining.length; i++) {
+    if (employeesInTraining[i].month.toLowerCase() === 'januari') {
+        console.log(`${employeesInTraining[i].name}: ${employeesInTraining[i].training}`)
+    }
+}
 
 // ==========================================
 // Opdracht 4a. Medewerkers worden ieder jaar beoordeelt op hun functioneren. Het is aan Bob om de scores om te zetten
@@ -81,6 +106,10 @@ const employeesInTraining = [
 // 6%
 // ==========================================
 
+console.log(`====================
+     OPDRACHT 4a
+====================`)
+
 const scores = [
 	{name: 'Max', score: 83, salaryIncrease: null},
 	{name: 'Sophia', score: 77, salaryIncrease: null},
@@ -88,6 +117,25 @@ const scores = [
 	{name: 'Nina', score: 66, salaryIncrease: null},
 	{name: 'Otis', score: 100, salaryIncrease: null},
 ];
+
+for (let i = 0; i < scores.length; i++) {
+    if (scores[i].score < 60) {
+        console.log("0%")
+        scores[i].salaryIncrease = "0%"
+    } else if (scores[i].score < 70) {
+        console.log("2%")
+        scores[i].salaryIncrease = "2%"
+    } else if (scores[i].score < 90) {
+        console.log("3%")
+        scores[i].salaryIncrease = "3%"
+    } else if (scores[i].score < 100) {
+        console.log("4%")
+        scores[i].salaryIncrease = "4%"
+    } else {
+        console.log("6%")
+        scores[i].salaryIncrease = "6%"
+    }
+}
 
 // ==========================================
 // Opdracht 4b. Breid je script uit door het percentage op te slaan in de 'salaryIncrease'-property van ieder object in de array.
@@ -104,6 +152,11 @@ const scores = [
 // ];
 // ==========================================
 
+console.log(`====================
+     OPDRACHT 4b
+====================`)
+
+console.log(scores)
 
 
 // ==========================================
@@ -123,6 +176,10 @@ const scores = [
 // ]
 // ==========================================
 
+console.log(`====================
+    OPDRACHT 5+6
+====================`)
+
 const employees = [
 	{firstName: 'Max', lastName: 'Janssen'},
 	{firstName: 'Sophia', lastName: 'Vries'},
@@ -130,6 +187,12 @@ const employees = [
 	{firstName: 'Nina', lastName: 'Berg'},
 	{firstName: 'Otis', lastName: 'Kuiper'},
 ];
+
+for (let i = 0; i < employees.length; i++) {
+    employees[i].email = `${employees[i].firstName}.${employees[i].lastName}@loop-it-solutions.nl`.toLowerCase();
+}
+
+console.log(employees);
 
 // ==========================================
 // Opdracht 6 (BONUS). Bob wil dat alle e-mailadressen in kleine letters worden opgeslagen, zodat ze consistent zijn.
