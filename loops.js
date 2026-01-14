@@ -7,6 +7,18 @@
 // ****
 // *****
 
+console.log("Hello world!");
+
+console.log(`====================
+     OPDRACHT 1
+====================`)
+
+const a = "*"
+
+for (let i = 1; i < 6; i++) {
+    console.log(`${a.repeat(i)}`);
+}
+
 // Tip: je kunt de .repeat() methode gebruiken om een karakter een n aantal keer te herhalen... Dit heb je nog niet geleerd, maar bekijk hiervoor dit MDN-artikel eens: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/repeat
 // ==========================================
 
@@ -21,6 +33,17 @@
 // klaar!
 // ==========================================
 
+console.log(`====================
+     OPDRACHT 2
+====================`)
+
+for (let i = 0; i < 6; i++) {
+    if (i === 5) {
+        console.log("klaar!")
+    } else {
+        console.log("loop...")
+    }
+}
 
 // ==========================================
 // Opdracht 3. Maak een for-loop die automatisch factuurnummers genereert in het formaat INV-0001, INV-0002, enzovoorts. Zorg ervoor dat je begint bij nummer 1 en dat de nummers oplopen. Er zijn in totaal 8 factuurnummers nodig.
@@ -36,6 +59,14 @@
 // 'INV-0008'
 
 // ==========================================
+
+console.log(`====================
+     OPDRACHT 3
+====================`)
+
+for (let i = 1; i < 9; i++) {
+    console.log(`INV-000${i}`);
+}
 
 // ==========================================
 // Opdracht 4. Schrijf een for-loop die van 9 tot en met 18 loopt en de uren logt.
@@ -56,6 +87,19 @@
 // 18:00
 // ==========================================
 
+console.log(`====================
+     OPDRACHT 4
+====================`)
+
+for (let i = 9; i < 19 ; i++) {
+    if (i === 12) {
+        console.log(`${i}:00 Lunchpauze`);
+    } else if (i === 17) {
+        console.log(`${i}:00 Bijna klaar...`);
+    } else {
+        console.log(`${i}:00`);
+    }
+}
 
 // ==========================================
 // Opdracht 5. Maak een for-loop die van 0 tot 9 loopt en de getallen 0 tot 9 logt.
@@ -73,12 +117,24 @@
 // >> 9
 // ==========================================
 
+console.log(`====================
+     OPDRACHT 5
+====================`)
+
+for (let i = 0; i < 10; i++) {
+    if (i === 9) {
+        console.log(`>> ${i}`)
+    } else {
+        console.log(`${">".repeat(i / 3)} ${i}`);
+    }
+}
 
 // ==========================================
 // Opdracht 6 (BONUS). Schrijf een for-loop die van 0 tot 100 loopt en de getallen print.
 // Echter, voor veelvouden van 3 print je "Fizz" in plaats van het nummer, en voor veelvouden van 5 print je "Buzz". Voor getallen die zowel een veelvoud van 3 als van 5 zijn, print je "FizzBuzz".
 
 // Verwachte uitkomsten:
+
 // 1
 // 2
 // Fizz
@@ -112,5 +168,21 @@
 // etc.
 // ==========================================
 
+console.log(`====================
+     OPDRACHT 6
+====================`)
 
+for (let i = 0; i < 101; i++) {
+    if (i === 0) {
+        console.log("0");
+    } else if (i % 3 === 0 && i % 5 === 0) {
+        console.log("FizzBuzz");
+    } else if (i % 3 === 0 ) {
+        console.log("Fizz");
+    } else if (i % 5 === 0) {
+        console.log("Buzz");
+    } else {
+        console.log(i);
+    }
+}
 
